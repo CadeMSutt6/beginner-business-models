@@ -1,32 +1,41 @@
-# Pricing & Unit Economics Cheat Sheet
+# Pricing and unit economics
 
-You don't need a finance degree to know whether a business model works. These five plain-English concepts cover 90% of early-stage decisions.
+Five basic numbers that show whether a business idea holds up.
 
----
+## 1. Gross margin
 
-## 1. Gross Margin (What you keep from each sale)
-**Formula:** `(Price - Direct Cost to Deliver) / Price`
+Formula: `(price - direct cost to deliver) / price`
 
-- **Example:** You sell a $50 digital template and pay $2 in payment processing fees.
-- **Gross Margin:** `($50 - $2) / $50 = 96%`
-- **Rule of thumb:** Digital products and software usually aim for 70%+; services 50%+; physical products 30–60%.
+Example: you sell a $50 template and pay $2 in card fees. Your gross margin is `($50 - $2) / $50 = 96%`.
 
-## 2. CAC — Customer Acquisition Cost
-**What it means:** How much you spend in ads, tools, or outreach to win **one** paying customer.
-- **Formula:** `Total Marketing & Sales Spend / New Customers Won`
-- If you get customers organically (content, referrals, direct outreach), your cash CAC can start near $0.
+Typical ranges: software and digital products are often above 70%, services around 50% or higher, and physical goods around 30% to 60%.
 
-## 3. LTV — Lifetime Value
-**What it means:** Total gross profit one customer brings in before they stop buying.
-- **Subscription example:** $20/month plan, average customer stays 8 months, 85% margin → `$20 × 8 × 0.85 = $136 LTV`.
-- **Healthy benchmark:** Aim for **LTV at least 3× CAC** once you start paying for ads.
+## 2. Customer acquisition cost (CAC)
 
-## 4. Break-Even Point
-**What it means:** How many sales you need each month to cover your fixed costs.
-- **Formula:** `Monthly Fixed Costs / Profit Per Sale`
-- **Example:** $120/month in software tools ÷ $40 profit per sale = **3 sales/month** to break even.
+This is what you spend on ads, tools, or outreach to get one paying customer.
 
-## 5. Three Simple Ways to Price as a Beginner
-1. **Cost-Plus:** Add a healthy markup on top of your time or product cost (easy starting point for physical goods).
-2. **Value-Based:** Price based on the outcome you deliver (best for services, B2B, and high-impact digital products).
-3. **Good / Better / Best Tiers:** Offer 3 clear options so customers can pick what fits their budget instead of just saying yes or no.
+Formula: `total marketing and sales spend / new customers`
+
+If your first customers come from referrals, posts, or direct messages, your cash CAC can start near $0.
+
+## 3. Lifetime value (LTV)
+
+This is the gross profit one customer brings in before they stop buying.
+
+Example: a $20 monthly plan where people stay 8 months at an 85% margin gives `$20 x 8 x 0.85 = $136` in LTV.
+
+If you run paid ads, a common target is LTV at least 3 times CAC.
+
+## 4. Break-even point
+
+This is how many sales per month cover your fixed bills.
+
+Formula: `monthly fixed costs / profit per sale`
+
+Example: $120 per month in software divided by $40 profit per sale means 3 sales per month to break even.
+
+## 5. Simple ways to pick a starting price
+
+1. Cost-plus: add a markup on top of your time or product cost.
+2. Value-based: price against the time or money you save the customer.
+3. Three tiers: offer a basic, standard, and full option so buyers can pick their budget.

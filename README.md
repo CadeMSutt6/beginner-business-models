@@ -1,22 +1,18 @@
-# Beginner Business Models Starter Kit
+# Beginner business models
 
-A plain-English collection of business model guides and copy-paste templates for new founders, students, and AI builders.
+Plain notes and templates for sketching out a basic business idea.
 
-## What's Inside
+## Files
 
-1. **[Business Model Canvas Template](./business-model-canvas.md)** — A one-page worksheet to map out your customers, offer, channels, revenue, and costs in 15 minutes.
-2. **[Pricing & Unit Economics Cheat Sheet](./pricing-and-unit-economics.md)** — Simple formulas (without MBA jargon) for pricing your offer, calculating profit margin, and checking if an idea can scale.
+- [business-model-canvas.md](./business-model-canvas.md) is a one-page sheet for mapping out customers, the offer, channels, revenue, and costs.
+- [pricing-and-unit-economics.md](./pricing-and-unit-economics.md) covers gross margin, customer acquisition cost, lifetime value, and break-even math.
 
-## How to Use This Repo
+## How I use these
 
-- **Read online:** Click any guide above to read it right here on GitHub.
-- **Make your own copy:** Click **Use this template** or copy any Markdown file into your own notes app (Notion, Google Docs, or Obsidian) and fill in the blanks.
-- **Brainstorm with AI:** Paste your filled-in Business Model Canvas into Grok and ask it to stress-test your assumptions, suggest pricing tiers, or find blind spots.
+Copy a file into Notion, Google Docs, or a local text editor and fill in one or two lines per section. If you want a second pair of eyes, paste the filled-in sheet into Grok and ask what assumptions look weak or what costs you missed.
 
-## Choosing Your First Business Model
+## Picking a first model
 
-If you are starting from scratch, pick the model that matches your current assets:
-
-- **Have a skill, little cash?** Start with a **Service or Freelance Retainer** to get paid while learning what customers actually struggle with.
-- **Notice the same problem repeatedly?** Package your process into a **Digital Product** (template, checklist, or playbook).
-- **Want recurring revenue?** Turn a repeated workflow into a lightweight **Subscription or Membership**.
+- If you have a skill and not much budget, start with a service or retainer so you get paid while learning what customers want.
+- If clients keep asking for the same thing, turn your process into a digital product like a template or checklist.
+- If people need ongoing help every month, package it as a simple subscription or membership.
